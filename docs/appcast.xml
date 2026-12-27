@@ -7,13 +7,13 @@
     <language>en</language>
     <item>
       <title>Version 1.2.1</title>
-      <pubDate>Sun, 27 Dec 2026 20:12:45 GMT</pubDate>
-      <sparkle:version>6</sparkle:version>
+      <pubDate>Sun, 27 Dec 2026 20:24:10 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:fullReleaseNotesLink>https://github.com/KAG1O/DynamicBar/releases/tag/v1.2.1</sparkle:fullReleaseNotesLink>
       <description><![CDATA[<ul><li>Liquid Glass on macOS 27.3. The island and the side volume and brightness indicator are clear, light-bending glass again. After the macOS 27.3 update they had turned into a plain blur.</li><li>Volume and brightness keys on macOS 27.3. macOS moved this permission from Accessibility to &quot;System &amp; App Protection Override&quot; and no longer asks for it. DynamicBar now notices when the keys aren&#x27;t allowed, opens the right list and walks you through it. &quot;Not Now&quot; keeps it quiet, or let macOS keep its own indicator.</li><li>Permissions in Settings. A new section shows what is allowed, what each permission is for, and how to turn on what is missing.</li><li>Permissions that stay. Releases are now signed with one certificate, so updates after this one should keep what you allowed. This time it has to be granted once more.</li></ul>]]></description>
-      <enclosure url="https://github.com/KAG1O/DynamicBar/releases/download/v1.2.1/DynamicBar.dmg" type="application/octet-stream" sparkle:edSignature="LjBsMVNiHg4Iw+bRIeD/8CVpF0op2AVdJIF82MC3i05CB2PPEmIMaWROU2bt52SVJT7F7r2FkP3i2Kbmpx/sCQ==" length="3647009"/>
+      <enclosure url="https://github.com/KAG1O/DynamicBar/releases/download/v1.2.1/DynamicBar.dmg" type="application/octet-stream" sparkle:edSignature="cqAinlGXZXWtLA6mvDY/ba87Xrt329Xy9Jiea0ApzG6ftEgm0hUj0WKCO3QJ8Zlbqo/LKTkRfNv2Ms6lRyXiBA==" length="3673106"/>
     </item>
     <item>
       <title>Version 1.2</title>
