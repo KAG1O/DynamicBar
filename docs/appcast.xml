@@ -7,13 +7,13 @@
     <language>en</language>
     <item>
       <title>Version 1.2.1</title>
-      <pubDate>Sun, 27 Dec 2026 19:48:21 GMT</pubDate>
-      <sparkle:version>4</sparkle:version>
+      <pubDate>Sun, 27 Dec 2026 19:59:58 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:fullReleaseNotesLink>https://github.com/KAG1O/DynamicBar/releases/tag/v1.2.1</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<ul><li>Liquid Glass on macOS 27.3. The island and the side volume and brightness indicator are clear, light-bending glass again. After the macOS 27.3 update they had turned into a plain blur.</li></ul>]]></description>
-      <enclosure url="https://github.com/KAG1O/DynamicBar/releases/download/v1.2.1/DynamicBar.dmg" type="application/octet-stream" sparkle:edSignature="OwXXtGGNbEQaB/FiO1fLXBvWMecUo6E0df5qsByy6DbOl0hS/goPedg5jRoY9PiOobDlDJd6XL8mjHTGdyQMBQ==" length="3646369"/>
+      <description><![CDATA[<ul><li>Liquid Glass on macOS 27.3. The island and the side volume and brightness indicator are clear, light-bending glass again. After the macOS 27.3 update they had turned into a plain blur.</li><li>Volume and brightness keys after an update. macOS can forget what you allowed when DynamicBar updates, and its own indicators come back. DynamicBar now notices and opens a short step-by-step window to set it right. &quot;Not Now&quot; keeps it quiet until the next update.</li><li>Permissions in Settings. A new section shows what is allowed, what each permission is for, and how to turn on what is missing.</li></ul>]]></description>
+      <enclosure url="https://github.com/KAG1O/DynamicBar/releases/download/v1.2.1/DynamicBar.dmg" type="application/octet-stream" sparkle:edSignature="FyyOqd3nK3c4sDi3yYsR7cftICLqGrt2Jg5jGDp7IJcQiEeeEXlW1wwrbHzai1VDUUAkVrWFPGMnup/nUozYAw==" length="3773160"/>
     </item>
     <item>
       <title>Version 1.2</title>
