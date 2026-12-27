@@ -94,7 +94,7 @@ xattr -cr /Applications/DynamicBar.app
 
 **Updates** — DynamicBar checks for new versions once a day and installs them when you agree. Turn it off, or check now, in Settings ▸ General ▸ Updates.
 
-**Permissions** — *Accessibility* lets the island take over the volume and brightness keys (choose “System” in Settings and it never needs it). *Automation ▸ Music* is optional and fetches artwork from the Music app. After an update macOS may forget these; DynamicBar then opens a short step-by-step window, and Settings ▸ Permissions shows what is allowed.
+**Permissions** — *Accessibility* (on macOS 27.3 and later, *System & App Protection Override*) lets the island take over the volume and brightness keys (choose “System” in Settings and it never needs it). *Automation ▸ Music* is optional and fetches artwork from the Music app. After an update macOS may forget these; DynamicBar then opens a short step-by-step window, and Settings ▸ Permissions shows what is allowed.
 
 ## Add-ons (DynamicBarKit)
 
